@@ -99,6 +99,7 @@ for j in range(10):
         f.grid(row=j, column=h)
 print(1)
 print(2)
+print(3)
 
 
 root.mainloop()
