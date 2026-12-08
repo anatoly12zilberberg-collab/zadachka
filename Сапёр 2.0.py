@@ -97,8 +97,8 @@ for j in range(10):
         f.bind("<Button-3>", lambda e, a=j, b = h: PKM(e,a,b))
         buttons[j].append(f)
         f.grid(row=j, column=h)
-
-
+print(1)
+print(2)
 
 
 root.mainloop()
